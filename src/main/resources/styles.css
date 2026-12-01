@@ -1,0 +1,93 @@
+/* Оформлення застосунку «Облік підрозділів та працівників» */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-accent: #2f6fb5;
+    -fx-focus-color: #2f6fb5;
+}
+
+.login-root {
+    -fx-background-color: linear-gradient(to bottom, #f5f8fc, #e6eef8);
+}
+
+.login-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3d63;
+}
+
+.login-subtitle {
+    -fx-text-fill: #5a6b80;
+    -fx-padding: 0 0 8 0;
+}
+
+.button.accent {
+    -fx-background-color: #2f6fb5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.accent:hover {
+    -fx-background-color: #285f9b;
+}
+
+.error-label {
+    -fx-text-fill: #a61b1b;
+    -fx-background-color: #fdecec;
+    -fx-border-color: #f2b8b8;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8 10 8 10;
+}
+
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3d63;
+}
+
+.bold {
+    -fx-font-weight: bold;
+}
+
+.hint {
+    -fx-text-fill: #5a6b80;
+    -fx-font-size: 12px;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+}
+
+.count-column {
+    -fx-font-weight: bold;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-padding: 4 14 4 14;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-border-color: #d5deea;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10 14 10 14;
+}
+
+.card-title {
+    -fx-text-fill: #5a6b80;
+    -fx-font-size: 12px;
+}
+
+.card-value {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3d63;
+}
+
+.status-bar {
+    -fx-background-color: #eef2f7;
+    -fx-border-color: #d5deea transparent transparent transparent;
+}
