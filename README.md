@@ -43,6 +43,10 @@ docs/                             — пояснювальна записка, �
    mvn javafx:run
    ```
    або зібрати jar: `mvn package` → `java -jar target/kursach-mudryi.jar`
+
+   **Без термінала (Windows):** один раз запустити `build-exe.bat` (подвійним кліком).
+   Він збирає `dist\KursachHR\KursachHR.exe` з вбудованою Java (jpackage) і створює
+   на робочому столі ярлик «Облік підрозділів». Далі програма запускається з ярлика.
 3. У вікні входу вказати сервер, порт, назву БД (`kursach_hr`), логін і пароль користувача PostgreSQL.
 
 ## Тести
