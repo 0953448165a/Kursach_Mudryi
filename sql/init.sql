@@ -5,6 +5,10 @@
 --          psql -U postgres -d kursach_hr -f sql/init.sql
 -- =============================================================
 
+-- Файл збережено в UTF-8. Явно вказуємо кодування клієнта, інакше psql у консолі
+-- Windows прочитає його як WIN1251 і українські літери в БД будуть пошкоджені.
+SET client_encoding = 'UTF8';
+
 DROP TABLE IF EXISTS employees;
 DROP TABLE IF EXISTS departments;
 
