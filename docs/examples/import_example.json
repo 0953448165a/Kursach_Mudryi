@@ -1,0 +1,52 @@
+{
+  "exportedAt": "2026-12-01T12:00:00",
+  "departments": [
+    {
+      "name": "Відділ логістики",
+      "location": "Склад №2, к. 12",
+      "phone": "+380542123410"
+    }
+  ],
+  "employees": [
+    {
+      "lastName": "Литвиненко",
+      "firstName": "Роман",
+      "middleName": "Вікторович",
+      "position": "Начальник відділу логістики",
+      "hireDate": "2018-05-14",
+      "salary": 39000.00,
+      "email": "lytvynenko@company.ua",
+      "departmentName": "Відділ логістики"
+    },
+    {
+      "lastName": "Ковальчук",
+      "firstName": "Дарина",
+      "middleName": "Олексіївна",
+      "position": "Логіст",
+      "hireDate": "2022-11-07",
+      "salary": 27500.00,
+      "email": "kovalchuk@company.ua",
+      "departmentName": "Відділ логістики"
+    },
+    {
+      "lastName": "Яковенко",
+      "firstName": "Петро",
+      "middleName": "Іванович",
+      "position": "Водій-експедитор",
+      "hireDate": "2023-02-20",
+      "salary": 23000.00,
+      "email": "yakovenko@company.ua",
+      "departmentName": "Відділ логістики"
+    },
+    {
+      "lastName": "Савченко",
+      "firstName": "Тарас",
+      "middleName": "Миколайович",
+      "position": "Java-розробник",
+      "hireDate": "2024-07-01",
+      "salary": 36000.00,
+      "email": "savchenko@company.ua",
+      "departmentName": "Відділ розробки ПЗ"
+    }
+  ]
+}

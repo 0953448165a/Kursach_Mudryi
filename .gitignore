@@ -5,5 +5,5 @@ target/
 *.iml
 .vscode/
 ~$*
-docs/
 dist/
+*.lnk
